@@ -1,0 +1,6 @@
+build-app-msvc-1441-fixed/
+*.exe
+*.dll
+installer/
+vtk-build-msvc-1441-full/
+vtk-build-msvc/
